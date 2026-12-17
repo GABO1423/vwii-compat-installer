@@ -12,7 +12,7 @@ It also doubles as an advanced maintenance and recovery tool featuring a **vWii 
 * **Open Homebrew Channel (OHBC)**: Install or uninstall the Homebrew Channel directly to the vWii System Menu from Wii U mode without needing game exploits.
 * **1-Click Express Setup & Uninstall**: Quickly batch install or remove the Homebrew Channel, d2x cIOS, IOS80 patches, USB Loader GX, and Open Shop Channel apps in a single step.
 * **USB Loader GX Setup**: Download the USB Loader GX app to SD, install the vWii forwarder channel (UNEO WAD), and download the Aroma Wii U forwarder (Boot2vWii WUHB).
-* **d2x cIOS Installer**: Install custom d2x cIOS into slots 248 (base 56), 249 (base 57), 250 (base 58), and 251 (base 59) directly, downloading required base IOS files from NUS or the Open Shop Channel.
+* **d2x cIOS Installer**: Install custom d2x cIOS into slots 248 (base 38), 249 (base 56), 250 (base 57), and 251 (base 58) directly, downloading required base IOS files from NUS or the Open Shop Channel.
 * **Batch WAD Installer**: Safely browse and install `.wad` files from the SD card.
 * **IOS80 Patcher**: Patch IOS80 (Trucha Bug, ES_Identify, NAND access) to run custom channels from the SD Card Menu, with an option to revert back to stock.
 * **Open Shop Channel Integration**: Download homebrew apps (such as LibreShop, Homebrew Browser, and the d2x cIOS installer) directly to the SD card.
